@@ -1,0 +1,28 @@
+# Python cache
+pycache/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code local settings
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Python environment files
+.env
+
+# Large ABS spatial reference file
+data/reference/SA2_2021_AUST_GDA94.shp
