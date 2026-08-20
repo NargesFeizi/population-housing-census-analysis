@@ -36,7 +36,7 @@ Data Source: Australian Bureau of Statistics (ABS), 2021 Census
 
 ## Repository Structure
 
-`text
+~~~text
 notebooks/
 ├── 01_data_audit.ipynb
 ├── 02_exploratory_data_analysis.ipynb
@@ -52,6 +52,7 @@ docs/
 └── data_dictionary.csv
 
 PROJECT_DEFINITION.md
+~~~
 
 
 This project is part of a broader data analytics portfolio designed to demonstrate complementary analytical tools and techniques across real-world datasets.
