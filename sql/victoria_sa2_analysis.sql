@@ -1,4 +1,4 @@
-CREATE DATABASE victoria_population_housing;vic_sa2_population_housing;
+CREATE DATABASE victoria_population_housing;
 
 USE victoria_population_housing;
 
